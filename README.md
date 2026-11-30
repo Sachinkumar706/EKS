@@ -1,4 +1,4 @@
-# Nielsen EKS upgrade POC (slim Terraform + Helm)
+# EKS upgrade POC (slim Terraform + Helm)
 
 Lab cluster that mirrors Nielsen’s provisioning pattern:
 
